@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="文栈办公是面向 Windows 的离线办公套件，支持文字、表格、演示和 PDF 导出。">
+  <meta name="theme-color" content="#17152d">
+  <title>文栈办公 · Windows 离线办公套件</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="release.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="#main"><span class="mark" aria-hidden="true"></span>文栈办公</a>
+      <nav aria-label="主导航">
+        <a href="#features">办公组件</a>
+        <a href="#support">常见问题</a>
+        <a class="nav-download" href="#download">下载 <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="platform"><span aria-hidden="true"></span> Windows 离线办公套件</p>
+        <h1 id="hero-title">文字、表格、演示，<br>一个安装包。</h1>
+        <p class="intro">用文栈办公撰写文档、计算数据、制作演示。支持 DOCX、XLSX、PPTX，并可导出 PDF。</p>
+        <div class="actions">
+          <a class="button" href="#download">下载 Windows 版 <span aria-hidden="true">↓</span></a>
+          <a class="quiet-link" href="#features">查看办公组件 <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="compatibility">版本 1.0.0 · Windows 10 / 11 x64 · 约 500 MiB</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-outer"></div>
+        <div class="orbit orbit-inner"></div>
+        <div class="artifact artifact-sheet">
+          <div class="artifact-head"><span>季度预算</span><i>XLSX</i></div>
+          <div class="cells"><b>项目</b><b>预算</b><b>实际</b><span>设计</span><span>8,000</span><span>7,600</span><span>研发</span><span>15,000</span><span>14,300</span><span>运营</span><span>6,000</span><span>5,200</span></div>
+        </div>
+        <div class="artifact artifact-slide">
+          <div class="artifact-head"><span>项目回顾</span><i>PPTX</i></div>
+          <div class="slide-canvas"><strong>下一阶段<br>行动计划</strong><span class="slide-disc"></span></div>
+        </div>
+        <div class="artifact artifact-document">
+          <div class="artifact-head"><span>项目方案</span><i>DOCX</i></div>
+          <div class="paper">
+            <div class="paper-kicker">项目方案</div>
+            <strong>从构想到执行</strong>
+            <div class="lines"><i></i><i></i><i></i></div>
+            <div class="note"><i></i><i></i></div>
+            <div class="lines"><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features" aria-labelledby="features-title">
+      <div class="shell">
+        <h2 id="features-title">三个办公组件</h2>
+        <div class="feature-grid">
+          <article class="feature writer">
+            <span class="feature-icon" aria-hidden="true">文</span>
+            <h3>文字文档</h3>
+            <p>从报告、简历到长篇文档，使用样式、表格和页面布局完成排版。</p>
+            <span class="format">DOCX · DOC · ODT</span>
+          </article>
+          <article class="feature calc">
+            <span class="feature-icon" aria-hidden="true">表</span>
+            <h3>电子表格</h3>
+            <p>用公式统计数据，筛选和排序记录，并用图表呈现结果。</p>
+            <span class="format">XLSX · XLS · ODS · CSV</span>
+          </article>
+          <article class="feature impress">
+            <span class="feature-icon" aria-hidden="true">演</span>
+            <h3>演示文稿</h3>
+            <p>制作幻灯片、插入图形和图片，放映演示或导出 PDF。</p>
+            <span class="format">PPTX · PPT · ODP</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="shell download" aria-labelledby="download-title">
+      <div class="download-panel">
+        <div class="download-intro">
+          <h2 id="download-title">下载文栈办公</h2>
+          <p>Windows 10 / 11 x64 · 版本 1.0.0 · 约 500 MiB</p>
+          <p>安装包包含全部编辑组件，可离线安装。</p>
+        </div>
+        <a class="button button-light" id="installer-link" href="../dist/WenzhanOffice-Setup-1.0.0-win-x64.exe" download>下载离线安装包 <span aria-hidden="true">↓</span></a>
+        <details class="integrity">
+          <summary>安装包校验与签名</summary>
+          <p>此版本的安装程序未签名。可在 PowerShell 中运行 <code>Get-FileHash</code>，将安装包的 SHA-256 与下方值核对。</p>
+          <code id="checksum">5318bc4182c9c1ab10bb4499f04e3fc65bce27ea6757ab35190a0eb0f95bda85</code>
+          <a id="checksum-link" href="../dist/WenzhanOffice-Setup-1.0.0-win-x64.exe.sha256" download>下载 SHA-256 校验文件</a>
+        </details>
+      </div>
+    </section>
+
+    <section class="shell support" id="support" aria-labelledby="support-title">
+      <h2 id="support-title">常见问题</h2>
+      <div class="questions">
+        <details>
+          <summary>如何安装和启动？</summary>
+          <p>下载安装包后双击运行，按界面提示完成安装。随后可从 Windows 开始菜单打开“文栈办公”。</p>
+        </details>
+        <details>
+          <summary>能打开原来的 Office 文件吗？</summary>
+          <p>可以打开常见的 DOCX、XLSX 和 PPTX 文件，也可以通过“另存为”保存这些格式。复杂排版、宏和部分专有功能的表现可能与原编辑器有差异。</p>
+        </details>
+        <details>
+          <summary>可以在离线环境中使用吗？</summary>
+          <p>可以。下载后的安装包包含文字、表格和演示所需的编辑组件，安装、打开本地文件和导出 PDF 都可离线完成。</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="shell footer-inner">
+      <a class="brand" href="#main"><span class="mark" aria-hidden="true"></span>文栈办公</a>
+      <p>编辑组件由 LibreOffice 26.8.3 提供。</p>
+      <div class="footer-links">
+        <a href="https://www.libreoffice.org/licenses/">组件许可证</a>
+        <a href="https://downloadarchive.documentfoundation.org/libreoffice/old/26.8.3.1/src/">对应源代码</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
